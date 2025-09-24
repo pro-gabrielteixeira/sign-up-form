@@ -1,0 +1,45 @@
+@font-face {
+  font-family: 'Tanker-Regular';
+  src: url('font/Tanker-Regular.woff2') format('woff2'),
+       url('font/Tanker-Regular.woff') format('woff'),
+       url('font/Tanker-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.container {
+	display: flex;
+	height: 100vh;
+}
+
+.sidebar {
+	width: min(40%, 920px);
+	flex: auto;
+	background-image: url("images/red-light-saber.png");
+	background-position-x: center;
+	background-position-y: center;
+	background-size: cover;
+}
+
+.form-section {
+	background-color: hsla(0, 0%, 0%, 0.9);
+	width: max(60%, calc(100vw - 920px));
+}
+
+h1 {
+	font-family: 'Tanker-Regular';
+	font-size: 5rem;
+	color: white;
+	width: 100%;
+	padding: 1rem;
+	margin-top: 10rem;
+	background-color: hsla(0, 0%, 0%, 0.3);
+	text-align: center;
+}
