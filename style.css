@@ -8,10 +8,21 @@
   font-style: normal;
 }
 
+:root {
+  --background: #0A0A0A;
+  --text-background: #0a0a0a60;
+  --highlight: #FF0D23;
+  --highlight-hover: #CC0A1C;
+  --text-primary: #FDFDFD;
+  --text-secondary: #6E6E6E;
+  --border: #2B2B2B;
+}
+
 * {
 	margin: 0;
 	padding: 0;
 	box-sizing: border-box;
+	color: var(--text-primary);
 }
 
 .container {
@@ -21,7 +32,6 @@
 
 .sidebar {
 	width: min(40%, 920px);
-	flex: auto;
 	background-image: url("images/red-light-saber.png");
 	background-position-x: center;
 	background-position-y: center;
@@ -29,17 +39,16 @@
 }
 
 .form-section {
-	background-color: hsla(0, 0%, 0%, 0.9);
+	background-color: var(--background);
 	width: max(60%, calc(100vw - 920px));
 }
 
 h1 {
 	font-family: 'Tanker-Regular';
 	font-size: 5rem;
-	color: white;
 	width: 100%;
 	padding: 1rem;
 	margin-top: 10rem;
-	background-color: hsla(0, 0%, 0%, 0.3);
+	background-color: var(--text-background);
 	text-align: center;
 }
