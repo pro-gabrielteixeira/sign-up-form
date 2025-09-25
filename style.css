@@ -76,10 +76,11 @@ h1 {
 .form-input {
 	display: flex;
 	flex-wrap: wrap;
+	justify-content: center;
 }
 
 .input-label {
-	margin: 2rem 10rem 0 0;
+	margin: 2rem 8rem 0 0;
 }
 
 .input-label label {
@@ -88,10 +89,22 @@ h1 {
 
 .input-label input {
 	width: 18rem;
-	height: 2rem;
+	height: 2.5rem;
 	margin-top: 0.5rem;
-	border: 2px solid #6E6E6E;
 	background-color: var(--background);
+	border-radius: 5px;
+	font-size: 1.2rem;
+	border: 2px solid var(--border);
+	padding: 1rem;
+}
+
+.input-label input:focus {
+	box-shadow: 2px 2px 25px var(--highlight-hover);
+	outline: none;
+}
+
+.input-label input:invalid {
+	border: 2px solid var(--highlight);
 }
 
 #create-account-btn {
@@ -106,10 +119,21 @@ h1 {
 
 #create-account-btn:hover {
 	cursor: pointer;
+	transition: 300ms;
 	border: 2px solid var(--background);
 	background-color: var(--highlight-hover);
 }
 
 #own-account-text {
 	margin-left: 3rem;
+}
+
+#own-account-text a {
+	text-decoration: none;
+	color: var(--text-secondary);
+}
+
+#own-account-text a:hover {
+	color: var(--highlight-hover);
+	transition: 300ms;
 }
