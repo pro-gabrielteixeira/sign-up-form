@@ -25,11 +25,11 @@
 					<div class="form-input">
 						<div class="input-label">
 							<label for="first-name">First Name:</label>
-							<input type="text" id="first-name" name="first-name" placeholder="Anakin">
+							<input type="text" id="first-name" name="first-name" placeholder="Anakin" pattern="[A-Za-zÀ-ÖØ-öø-ÿ ]+" title="Write your name, without numbers or special characters">
 						</div>
 						<div class="input-label">
 							<label for="last-name">Last Name:</label>
-							<input type="text" id="last-name" name="last-name" placeholder="Skywalker">
+							<input type="text" id="last-name" name="last-name" placeholder="Skywalker" pattern="[A-Za-zÀ-ÖØ-öø-ÿ ]+" title="Write your last name, without numbers or special characters">
 						</div>
 						<div class="input-label">
 							<label for="email">Email:</label>
@@ -41,11 +41,11 @@
 						</div>
 						<div class="input-label">
 							<label for="password">Password:</label>
-							<input type="password" name="password" id="password" placeholder="">
+							<input type="password" name="password" id="password" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$" title="Password should have at least 8 characters, including an uppercase and lowercase letter, a number, and a symbol"required>
 						</div>
 						<div class="input-label">
 							<label for="password-confirmation">Confirm Password:</label>
-							<input type="password" name="password-confirmation" id="password-confirmation">
+							<input type="password" name="password-confirmation" id="password-confirmation" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$" title="Password should have at least 8 characters, including an uppercase and lowercase letter, a number, and a symbol" required>
 						</div>
 					</div>
 				</div>

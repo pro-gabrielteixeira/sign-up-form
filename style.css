@@ -103,7 +103,7 @@ h1 {
 	outline: none;
 }
 
-.input-label input:invalid {
+.input-label input[type="password"]:invalid {
 	border: 2px solid var(--highlight);
 }
 
